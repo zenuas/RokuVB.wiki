@@ -1,5 +1,5 @@
-Rokuは.NET Framework上で動く実験的なコンパイラである
-実装目標は次の通り
+Rokuは.NET Framework上で動く実験的なコンパイラである  
+実装目標は次の通り  
 
 * 型のみ実装し、クラスは実装しない
 * 関数の仕様はシンプルにする
@@ -11,9 +11,9 @@ Rokuは.NET Framework上で動く実験的なコンパイラである
 * VS2015のVBでコードを全面的に書き直す(旧 RokuはVS2005/.NET Framework2だから色々面倒だった)
 * ソース管理にGitを使ってみる
 
-Rokuのコンパイルは次のフェーズに分かれる
+Rokuのコンパイルは次のフェーズに分かれる  
 * パース部(Parse)
-* 名前解決(NameResolve)
+* [[名前解決(NameResolve)|https://github.com/zenuas/Roku/wiki/%E5%90%8D%E5%89%8D%E8%A7%A3%E6%B1%BA(NameResolve)]]
 * 正規化(Normalize)
 * クロージャー変換(Closure)
 * プロトタイプ型付け(Typing.Prototype)
