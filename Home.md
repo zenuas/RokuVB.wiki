@@ -17,7 +17,7 @@ Rokuのコンパイルは次のフェーズに分かれる
 * [[正規化(Normalize)|https://github.com/zenuas/Roku/wiki/%E6%AD%A3%E8%A6%8F%E5%8C%96(Normalize)]]
 * [[クロージャー変換(Closure)|https://github.com/zenuas/Roku/wiki/%E3%82%AF%E3%83%AD%E3%83%BC%E3%82%B8%E3%83%A3%E3%83%BC%E5%A4%89%E6%8F%9B(Closure)]]
 * [[プロトタイプ型付け(Typing.Prototype)|https://github.com/zenuas/Roku/wiki/%E3%83%97%E3%83%AD%E3%83%88%E3%82%BF%E3%82%A4%E3%83%97%E5%9E%8B%E4%BB%98%E3%81%91(Typing.Prototype)]]
-* 静的型付け(Typing.TypeStatic)
+* [[静的型付け(Typing.TypeStatic)|https://github.com/zenuas/Roku/wiki/%E9%9D%99%E7%9A%84%E5%9E%8B%E4%BB%98%E3%81%91(Typing.TypeStatic)]]
 * 型推論(Typing.TypeInference)
 * 中間コード翻訳(Translater)
 * コード出力(Assemble)
