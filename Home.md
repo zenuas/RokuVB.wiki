@@ -14,7 +14,7 @@ Rokuは.NET Framework上で動く実験的なコンパイラである
 Rokuのコンパイルは次のフェーズに分かれる  
 * パース部(Parse)
 * [[名前解決(NameResolve)|https://github.com/zenuas/Roku/wiki/%E5%90%8D%E5%89%8D%E8%A7%A3%E6%B1%BA(NameResolve)]]
-* 正規化(Normalize)
+* [[正規化(Normalize)|https://github.com/zenuas/Roku/wiki/%E6%AD%A3%E8%A6%8F%E5%8C%96(Normalize)]]
 * クロージャー変換(Closure)
 * プロトタイプ型付け(Typing.Prototype)
 * 静的型付け(Typing.TypeStatic)
