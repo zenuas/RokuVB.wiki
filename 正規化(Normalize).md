@@ -10,7 +10,7 @@ https://github.com/zenuas/Roku/blob/master/Compiler/Normalize.vb
 * 変数定義の右辺(`var x = 1 + 2 + 3`)
 * if文の式(`if x == 1 + 2 + 3`)
 
-分解は次のように行う
+分解は次のように行う  
 $マークの付いた変数は擬似変数である
 ```
 var x = 1 + 2 + 3
