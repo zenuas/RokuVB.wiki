@@ -15,7 +15,7 @@ Rokuのコンパイルは次のフェーズに分かれる
 * パース部(Parse)
 * [[名前解決(NameResolve)|https://github.com/zenuas/Roku/wiki/%E5%90%8D%E5%89%8D%E8%A7%A3%E6%B1%BA(NameResolve)]]
 * [[正規化(Normalize)|https://github.com/zenuas/Roku/wiki/%E6%AD%A3%E8%A6%8F%E5%8C%96(Normalize)]]
-* クロージャー変換(Closure)
+* [[クロージャー変換(Closure)|https://github.com/zenuas/Roku/wiki/%E3%82%AF%E3%83%AD%E3%83%BC%E3%82%B8%E3%83%A3%E3%83%BC%E5%A4%89%E6%8F%9B(Closure)]]
 * プロトタイプ型付け(Typing.Prototype)
 * 静的型付け(Typing.TypeStatic)
 * 型推論(Typing.TypeInference)
