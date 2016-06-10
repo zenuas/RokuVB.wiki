@@ -47,7 +47,7 @@ sub f1(f0_frame, y: Int) Int
 sub f2(f0_frame, f1_frame, z: Int) Int
     return(f1_frame.x + f1_frame.y + z)
 ```
-まず`return(x + y + z)`について考える  
+`return(x + y + z)`について考える  
 `x`はf0の変数で`y`はf1の変数である、いずれも関数外の変数のためf2はクロージャとなる  
 `x`を参照しているため、f2とf0の間にある関数へ引数`f0_frame`を取るようにBind操作を行う  
 同じく`y`を参照しているため、f2とf1の間にある関数へ引数`f1_frame`を取るようにBind操作を行う  
