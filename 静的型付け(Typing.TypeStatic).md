@@ -4,7 +4,7 @@ https://github.com/zenuas/Roku/blob/master/Compiler/Typing.vb
 ここでは型付けが簡単に済むものだけ型推論の前に型付けを行っておくフェーズである  
 
 簡単に済む型付けは次の通り  
-* 数値はInt型
+* 数値は[Int|Long|Short|Byte]の複合型
 * 文字列はString型
 * TypeFunctionNode
 * TypeNode(総称型でない場合に限る)
