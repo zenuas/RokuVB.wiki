@@ -9,6 +9,7 @@ https://github.com/zenuas/Roku/blob/master/Compiler/Normalize.vb
 * 関数呼び出しの引数部(`f(1 + 2 + 3, 4 * 5 * 6, 7)`)
 * 変数定義の右辺(`var x = 1 + 2 + 3`)
 * if文の式(`if x == 1 + 2 + 3`)
+* switch文の式(`switch 1 + 2 + 3`)
 
 分解は次のように行う  
 $マークの付いた変数は擬似変数である
