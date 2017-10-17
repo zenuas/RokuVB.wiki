@@ -15,5 +15,5 @@ sub #Alloc(Hoge(@T1, @T2), @T1, @T2) Hoge(@T1, @T2)
 ```
 
 
-関数の作成時にはクロージャの場合に限り引数にBindを追加する  
-[[クロージャー変換(Closure)|https://github.com/zenuas/Roku/wiki/%E3%82%AF%E3%83%AD%E3%83%BC%E3%82%B8%E3%83%A3%E3%83%BC%E5%A4%89%E6%8F%9B(Closure)]]の例で示したframeの引数追加に当たる  
+<strike>関数の作成時にはクロージャの場合に限り引数にBindを追加する  
+[[クロージャー変換(Closure)|https://github.com/zenuas/Roku/wiki/%E3%82%AF%E3%83%AD%E3%83%BC%E3%82%B8%E3%83%A3%E3%83%BC%E5%A4%89%E6%8F%9B(Closure)]]の例で示したframeの引数追加に当たる</strike>  
