@@ -8,5 +8,6 @@ Rokuのコンパイルは次のフェーズに分かれる
 * [[プロトタイプ型付け(Typing.Prototype)|プロトタイプ型付け(Typing.Prototype)]]
 * [[静的型付け(Typing.TypeStatic)|静的型付け(Typing.TypeStatic)]]
 * [[型推論(Typing.TypeInference)|型推論(Typing.TypeInference)]]
-* [[中間コード翻訳(Translater)|中間コード翻訳(Translater)]]
+* [[クロージャー翻訳(Translater.ClosureTranslate)|クロージャー翻訳(Translater.ClosureTranslate)]]
+* [[中間コード翻訳(Translater.Translate)|中間コード翻訳(Translater.Translate)]]
 * [[コード出力(Assemble)|コード出力(Assemble)]]
