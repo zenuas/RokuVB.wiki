@@ -2,7 +2,7 @@ https://github.com/zenuas/Roku/blob/master/Compiler/Translater.vb
 
 関数(RkFunction)を仮想マシン語(InCode0)に翻訳する  
 この仮想マシン語は構造化できないためif文やswitch文などを全てgoto文に翻訳する必要がある  
-1命令で1回の代入か、関数呼び出ししかできないがすでに[[正規化(Normalize)|正規化(Normalize)]]で事前に変換済みであるのでここでは意識しない  
+1命令で1回の代入か、関数呼び出ししかできないがすでに[[正規化(Normalize)|正規化(Normalize)]]で事前に変換済みのためここでは意識しない  
 
 * if文の変換  
     ifの分岐先、elseの分岐先にラベルを設定し、ifの結果によりgotoを行うよう変換する  
