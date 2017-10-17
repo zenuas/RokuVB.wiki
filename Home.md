@@ -10,4 +10,4 @@ Rokuのコンパイルは次のフェーズに分かれる
 * [[型推論(Typing.TypeInference)|型推論(Typing.TypeInference)]]
 * [[クロージャー翻訳(Translater.ClosureTranslate)|クロージャー翻訳(Translater.ClosureTranslate)]]
 * [[中間コード翻訳(Translater.Translate)|中間コード翻訳(Translater.Translate)]]
-* [[コード出力(Assemble)|コード出力(Assemble)]]
+* [[コード出力(CommonIL)|コード出力(CommonIL)]]
