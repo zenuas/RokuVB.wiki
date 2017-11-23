@@ -7,7 +7,7 @@ https://github.com/zenuas/Roku/blob/master/Compiler/Translater.vb
 * クロージャ関数呼び出し
   クロージャ関数呼び出し前にframeの各フィールドへ代入を行う
 * if文の変換  
-  ifの分岐先、elseの分岐先にラベルを設定し、ifの結果によりgotoを行うよう変換する  
+  elseにのみ分岐先にラベルを設定し、ifの結果によりgotoを行うよう変換する  
 * switch文の変換  
   caseを上から順に検証するif文の形に変換する  
   キャストパターンや、配列パターンの場合は条件にあえば代入を行うようにする  
@@ -31,8 +31,7 @@ else
 
 $0 = a + b
 $1 = $0 >= 10
-if $1 goto THEN_ else goto ELSE_
-THEN_:
+if $1 else goto ELSE_ # ifの条件に合致する時は次行に進む
 print(1)
 goto ENDIF_
 ELSE_:
