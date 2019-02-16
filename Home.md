@@ -4,7 +4,7 @@ Rokuのコンパイルは次のフェーズに分かれる
 * [[パース部(Parse)|パース部(Parse)]]
 * [[名前解決(NameResolve)|名前解決(NameResolve)]]
 * [[正規化(Normalize)|正規化(Normalize)]]
-* [[クロージャー変換(Closure)|クロージャー変換(Closure)]]
+* [[クロージャー探索(Closure)|クロージャー探索(Closure)]]
 * [[プロトタイプ型付け(Typing.Prototype)|プロトタイプ型付け(Typing.Prototype)]]
 * [[静的型付け(Typing.TypeStatic)|静的型付け(Typing.TypeStatic)]]
 * [[型推論(Typing.TypeInference)|型推論(Typing.TypeInference)]]
